@@ -757,6 +757,19 @@ h3 {
   margin: var(--space-6) 0 0;
 }
 
+.capabilities-note a {
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-decoration-color: rgba(250, 204, 21, 0.35);
+  text-underline-offset: 3px;
+  transition: text-decoration-color var(--transition-base);
+}
+
+.capabilities-note a:hover,
+.capabilities-note a:focus-visible {
+  text-decoration-color: currentColor;
+}
+
 /* Proof-of-work gallery. Markup template lives (commented out) in index.html. */
 
 .proof-grid {
